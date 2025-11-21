@@ -1,0 +1,144 @@
+<html>
+<head>
+<title>La mia pagina web</title>
+
+<style>
+    body {
+        font-family: "Indie Flower", cursive;
+    }
+
+    .section-content {
+        display: none; 
+        margin-left: 10px;
+    }
+
+    .toggle-title {
+        cursor: pointer;
+        background: #e6e6e6;
+        padding: 10px;
+        border-radius: 5px;
+        width: fit-content;
+    }
+
+    .toggle-title:hover {
+        background: #d5d5d5;
+    }
+
+    table {
+        margin-top: 20px;
+        border-collapse: collapse;
+    }
+    table, th, td {
+        border: 1px solid rgb(0, 0, 0);
+    }
+    th, td {
+        padding: 8px;
+        text-align: left;
+    }
+    .inter-container {
+        display: flex;
+        align-items: flex-start;
+        margin-top: 10px;
+    }
+    .inter-container img {
+        width: 120px; 
+        height: auto;
+        margin-right: 15px;
+    }
+</style>
+
+
+<script>
+    function toggle(id) {
+        const section = document.getElementById(id);
+        section.style.display = section.style.display === "none" ? "block" : "none";
+    }
+</script>
+
+</head>
+<body>
+
+<h1>La mia pagina</h1>
+<h2>Presentazione</h2>
+
+<p>Ciao, io mi chiamo Federico, ho 16 anni, vivo in provincia di Brescia e frequento l'Itis Castelli.
+in questa pagina parlerò un po di me, delle mie passioni e della mia vita qui all'itis.</p>
+
+<table>
+  <tr>
+    <td><strong>Nome e cognome</strong></td>
+    <td>Federico Miss</td>
+  </tr>
+  <tr>
+    <td><strong>Età</strong></td>
+    <td>16</td>
+  </tr>
+  <tr>
+    <td><strong>Residenza</strong></td>
+    <td><a href="https://it.wikipedia.org/wiki/Borgosatollo" target="_blank">Borgosatollo</a></td>
+  </tr>
+  <tr>
+    <td><strong>Scuola</strong></td>
+    <td>Itis Castelli</td>
+  </tr>
+</table>
+
+<h2 class="toggle-title" onclick="toggle('bio')">Biografia ▼</h2>
+<div id="bio" class="section-content">
+<p>Sono nato a Brescia nel 2009, Ho un fratello di nome Alessio, che è più grande di me di 10 anni, oltre che ad una nipote di quasi 2 anni di nome Ambra e un'altra che
+arriverà a breve e che si chiamerà Aurora.
+ho un buon numero di amici ma fra tanti il mio migliore amico Gabriele al quale voglio tanto bene. 
+ fin da bambino sono sempre andato bene a scuola, dalle elementari fino alle medie, nonostante non mi piaceva molto andarci, ma da 
+quando sono all'Itis, ho riuscito a trovare un minimo la voglia di fare, dato che è la scuola che ho voluto sempre fare da quando ero 
+alle medie.
+Ho però anche problemi a socializzare con gli altri ragazzi, ma con il passare del tempo sono riuscito a contrastare questo problema:
+alle medie ho trovato tanti amici, ho fatto nuove conoscenze e spero di farne tante altre in futuro.</p>
+</div>
+
+<h2 class="toggle-title" onclick="toggle('passioni')">Le mie passioni ▼</h2>
+<div id="passioni" class="section-content">
+<p>Ho tante passioni, tra le tante ho quella per i videogiochi, i quali quando ho del tempo libero o quando non devo studiare
+    mi rilasso giocandoci, nella passione per il gioco aggiungo anche il giocare con mia nipote quando mio fratello la porta a casa mia, a me
+    piace tanto giocare insieme a lei, mi fa stare bene. Non faccio alcuno sport, anche se è da un po di tempo che vorrei iniziare a fare palestra,
+    per trovare nuove cose da fare durante la giornata.
+    Altre passioni sono anche dormire, prima di studiare o dopo, o se non ho voglia di giocare mi piace sdraiarmi e riposare, anche mangiare mi
+    piace tanto, io sono un ragazzo di buona forchetta, quando vedo il cibo finisce il mio parlare, e inizia il mio zittire: quando inizio a 
+    mangiare mi zittisco, mi concentro solo su quello.
+    La musica è un'altra cosa che mi piace tanto: ascolto musica rap, quella che preferisco è quella degli anni 2000/2010, infatti ascolto artisti
+     come Fabri Fibra, Club Dogo, Mondo Marcio, ma anche artisti americani come Ice Cube, 50 Cent, ma tra tutti il mio preferito in assoluto è <a href="Eminem.html" target="_blank">Eminem</a><br><br>
+</p>
+
+<div class="inter-container">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Internazionale_Milano_2021.svg/250px-FC_Internazionale_Milano_2021.svg.png" alt="Stemma Inter">
+  <p>Ma la mia passione più grande è senza dubbio la passione per <a href="https://www.inter.it/it" target="_blank">l'Inter</a>, 
+    è la squadra che tifo, guardo ogni partita, sia a casa che quando sono fuori con i miei genitori,
+    e guai se qualcuno ne parla male. Ho tanti oggetti dell'inter: tante maglie, due cappelli, una sciarpa, perfino una bottiglia di birra.</p>
+</div>
+</div>
+
+<h2 class="toggle-title" onclick="toggle('itis')">La mia esperienza all'Itis ▼</h2>
+<div id="itis" class="section-content">
+<div class="inter-container">
+  <p style="flex: 1;">
+    Come detto prima frequento 
+    <a href="https://www.iiscastelli.edu.it/" target="_blank">l'Itis Castelli</a>. é stata sopratutto la 
+    mia passione per l'uso dei computer a convincermi di scegliere questa scuola.
+    L'11 Settembre 2023 ho iniziato ufficialmente la mia avventura in questa scuola; 
+    all'inizio ho avuto un po' di difficoltà ad ambientarmi e alle nuove materie, ma con il passare 
+    del tempo mi sono impegnato sempre di più e sono riuscito a farmi promuovere a giugno. 
+    La prima per ora la classifico come migliore anno tra i 3 che ho trascorso, e spero che quest'anno 
+    riesca ad eguagliarlo.
+    La seconda invece è stato un anno travagliato: tanti amici non c'erano più e per un periodo ne ho 
+    anche sofferto, ciò mi ha portato a peggiorare il mio quadro generale e per quanto mi sia sforzato, 
+    sono stato rimandato. Fortunatamente mi hanno promosso e ora sono motivato a fare del mio meglio per 
+    non ripetere la storia dell'anno scorso.
+  </p>
+
+  <img src="https://dimages2.corriereobjects.it/files/og_thumbnail/files/fp/uploads/2023/03/04/6402fdd745641.r_d.1288-782-0.jpeg" 
+       alt="ITIS Castelli Brescia" 
+       style="width: 300px; height: auto; margin-left: 15px; border-radius: 8px;">
+</div>
+</div>
+
+</body>
+</html>
