@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eminem</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: left;
+      color: #111;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1em;
+      text-align: justify;
+    }
+
+    /* Contenitore tabella + foto */
+    .info-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 40px;
+      gap: 40px;
+    }
+
+    table {
+      width: 100%;
+      max-width: 600px;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    table td {
+      border: 1px solid #ccc;
+      padding: 12px 15px;
+      font-size: 1.1em;
+    }
+
+    table td:first-child {
+      font-weight: bold;
+      background: #e9e9e9;
+      width: 40%;
+    }
+
+    img {
+      width: 400px;
+      height: auto;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Pulsanti */
+    .btn {
+      margin-top: 30px;
+      padding: 12px 20px;
+      font-size: 1.2em;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-right: 15px;
+    }
+
+    .btn:hover {
+      background: #555;
+    }
+
+    /* Sezioni nascoste */
+    .section {
+      display: none;
+      margin-top: 20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 1.1em;
+    }
+  </style>
+
+  <script>
+    function toggleSection(id) {
+      const section = document.getElementById(id);
+      section.style.display = section.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</head>
+<body>
+
+  <h1>Eminem</h1>
+
+  <p>
+    <a href="https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR" target="_blank">Eminem</a>, il cui vero nome è 
+    Marshall Bruce Mathers III è un rapper, produttore discografico e attore statunitense nato il 
+    17 ottobre 1972 a St. Joseph, nel Missouri. Considerato uno degli artisti hip-hop più influenti di sempre, 
+    Eminem ha rivoluzionato il genere grazie alla sua abilità unica nello storytelling, nella tecnica di scrittura 
+    e nella velocità di esecuzione. Oggi rimane una figura iconica del rap mondiale.
+  </p>
+
+  <div class="info-container">
+
+    <table>
+      <tr>
+        <td>Nome di battesimo</td>
+        <td>Marshall Bruce Mathers III</td>
+      </tr>
+      <tr>
+        <td>Data di nascita</td>
+        <td>17 ottobre 1972</td>
+      </tr>
+      <tr>
+        <td>Luogo di nascita</td>
+        <td>St. Joseph, Missouri (USA)</td>
+      </tr>
+      <tr>
+        <td>Genere musicale</td>
+        <td>Hip-hop / Rap</td>
+      </tr>
+    </table>
+
+    <img src="https://cdn.shopify.com/s/files/1/0759/8840/2471/files/eminem-slim-shady-marshall-mathers-rapper-live-concert_1024x1024.jpg?v=1698937776" alt="Eminem">
+
+  </div>
+
+  <button class="btn" onclick="toggleSection('bio')">Biografia</button>
+  <button class="btn" onclick="toggleSection('premi')">Riconoscimenti</button>
+
+  <div id="bio" class="section">
+    Eminem cresce a Detroit in un contesto familiare difficile, segnato da povertà e bullismo. Sin da giovane si 
+    appassiona al rap, partecipando a battaglie freestyle nei club locali. La svolta arriva quando il produttore 
+    Dr. Dre nota il suo talento e lo mette sotto contratto. Da lì la sua carriera decolla rapidamente,
+    riuscì a trovare nella musica un mezzo di liberazione e riscatto, successivamente riuscì anche a diventare
+    uno degli artisti più venduti e influenti della storia della musica.
+    Il successo globale arriva nel 1999 con The Slim Shady LP, seguito da pietre miliari come 
+    The Marshall Mathers LP e The Eminem Show. Ha vinto numerosi Grammy Awards
+    e un Premio Oscar per Lose Yourself.  La sua vita privata, spesso 
+    tormentata, diventa parte centrale dei suoi testi, contribuendo alla sua autenticità artistica.
+  </div>
+
+  <div id="premi" class="section">
+    <ul>
+      <li>Grammy Awards in varie categorie rap</li>
+      <li>1 Premio Oscar per “Lose Yourself” (Miglior Canzone Originale)</li>
+      <li>1 MTV Global Icon Award</li>
+      <li>Numerosi MTV Video Music Awards (VMA)</li>
+      <li>Billboard Music Awards tra cui Artista del Decennio (2000–2009)</li>
+      <li>Inserimento nella Rock & Roll Hall of Fame (2022)</li>
+    </ul>
+  </div>
+
+</body>
+</html>
